@@ -294,3 +294,21 @@ h2 i{color:var(--oliva)}
   .hero-visor{top:9%}
 }
 @media (min-width:701px){ .tela p:not(.tela-num){max-width:56%} }
+
+/* SEO: chave no H1, perguntas, links */
+.hero h1 .h1-chave{display:block;font-size:.74rem;line-height:1.5;letter-spacing:.2em;margin-bottom:22px;color:var(--oliva)}
+.faq{background:var(--creme);padding:clamp(90px,12vw,150px) calc(var(--pad) + 60px) clamp(80px,10vw,130px) var(--pad)}
+.faq-lista{display:grid;gap:12px;max-width:900px}
+.faq details{background:#fbf9f3;border:1px solid rgba(43,47,34,.1);border-radius:18px;padding:0 24px}
+.faq summary{cursor:pointer;list-style:none;padding:20px 30px 20px 0;font-weight:600;font-size:1.02rem;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--oliva);transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq details p{padding:0 0 22px;color:#4a4d40}
+.guias{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.guias a{padding:12px 18px;border-radius:999px;border:1.5px solid rgba(43,47,34,.2);text-decoration:none;font-weight:500;font-size:.92rem}
+.guias a:hover{background:var(--musgo);color:var(--creme);border-color:var(--musgo)}
+.rodape-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:22px}
+.rodape-links a{color:var(--creme);text-decoration:none;font-size:.85rem;opacity:.85}
+.rodape-end{margin-top:14px;font-size:.8rem}
+@media (max-width:1000px){.faq{padding-left:var(--pad);padding-right:var(--pad)}}
